@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.eml
+!sample_email.eml
+*_analysis.pdf
+*_analysis.csv
+*_analysis.json

@@ -1,0 +1,47 @@
+From: Test Sender <notice@example.com>
+To: Analyst <analyst@example.net>
+Reply-To: reply@example.org
+Return-Path: <bounce@example.org>
+Subject: Urgent account review (synthetic sample)
+Date: Fri, 18 Dec 2026 10:00:00 +0000
+Message-ID: <synthetic@example.com>
+Received: from relay.example.net ([2001:db8::10]) by inbox.example.net with
+ ESMTPS; Fri, 18 Dec 2026 10:00:20 +0000
+Received: from origin.example.com ([192.0.2.10]) by relay.example.net with
+ ESMTP; Fri, 18 Dec 2026 10:00:00 +0000
+Received-SPF: softfail (not a pass)
+Authentication-Results:
+ inbox.example.net; spf=softfail; dkim=none; dmarc=temperror
+X-Mailer: Thunderbird
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3709845034719381480=="
+
+--===============3709845034719381480==
+Content-Type: multipart/alternative;
+ boundary="===============6946024910984021740=="
+
+--===============6946024910984021740==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Synthetic example. Visit http://192.0.2.10/review (not a real service).
+
+--===============6946024910984021740==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><a href=3D"https://example.org/review">https://example.com/review=
+</a></body></html>
+
+--===============6946024910984021740==--
+
+--===============3709845034719381480==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="example.txt"
+MIME-Version: 1.0
+
+SGFybWxlc3Mgc3ludGhldGljIGF0dGFjaG1lbnQuCg==
+
+--===============3709845034719381480==--
